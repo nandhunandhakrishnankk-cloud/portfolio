@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Nandha Krishnan K K, BCA Design Technology student at Jain University, Kochi.">
+  <title>Nandha Krishnan K K | BCA Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo">NK<span>.</span> <small>Nandha Krishnan</small></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#activities">Activities</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch to light mode">☀</button>
+        <button type="button" class="icon-btn hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home">
+      <!-- Decorative floating code symbols -->
+      <div class="floating" aria-hidden="true">
+        <span>&lt;/&gt;</span><span>{ }</span><span>#include</span>
+        <span>def</span><span>( ) =&gt;</span><span>SELECT *</span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Hello, world. I am</p>
+          <h1>Nandha Krishnan <span class="gradient-text">K&nbsp;K</span></h1>
+          <p class="designation">BCA Design Technology · Jain University, Kochi</p>
+          <p class="typing-line" aria-hidden="true">&gt; <span id="typing"></span><span class="cursor">|</span></p>
+          <p class="intro">An enthusiastic BCA student passionate about programming, technology, problem-solving, and building creative digital solutions. Currently exploring the world of computer science and developing practical skills through projects and continuous learning.</p>
+
+          <div class="btn-row">
+            <a href="#projects" class="btn btn-primary">View My Projects</a>
+            <a href="#" class="btn btn-outline" data-link="resume">Download Resume</a>
+          </div>
+          <div class="social-row">
+            <a href="#" data-link="github">GitHub ↗</a>
+            <a href="#" data-link="linkedin">LinkedIn ↗</a>
+          </div>
+        </div>
+
+        <div class="photo-wrap">
+          <img id="profilePhoto" class="photo" alt="Profile photo placeholder for Nandha Krishnan K K">
+          <p class="photo-badge">🌱 First-year learner</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section section-alt" id="about">
+      <div class="container reveal">
+        <p class="eyebrow">About me</p>
+        <h2>Curious first, expert later</h2>
+        <!-- Edit these cards so they sound like you -->
+        <div class="grid">
+          <article class="card">
+            <h3>🎓 Background</h3>
+            <p>I completed [your Plus Two stream or previous course] at [school name] and am now in my first year of BCA Design Technology at Jain University, Kochi.</p>
+          </article>
+          <article class="card">
+            <h3>💡 Why BCA</h3>
+            <p>I chose BCA because I want to understand how software works and learn to build it myself, with an eye for good design.</p>
+          </article>
+          <article class="card">
+            <h3>🖥️ Interests</h3>
+            <p>I am interested in computer science, web design and problem-solving. I am exploring which area suits me best.</p>
+          </article>
+          <article class="card">
+            <h3>⌨️ Programming</h3>
+            <p>I am practising the basics: logic building, writing small programs and making simple web pages.</p>
+          </article>
+          <article class="card">
+            <h3>🎯 Learning goals</h3>
+            <p>Get comfortable with one programming language, learn Git, and finish a few small projects this year.</p>
+          </article>
+          <article class="card">
+            <h3>🚀 Aspiration</h3>
+            <p>To grow into a developer or design technologist who builds useful, friendly digital products.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS (filled by script.js) ========== -->
+    <section class="section" id="skills">
+      <div class="container reveal">
+        <p class="eyebrow">Technical skills</p>
+        <h2>What I am learning</h2>
+        <p class="section-note">Levels show where I am today: Exploring → Learning → Practising.</p>
+        <div class="grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ========== ACHIEVEMENTS (filled by script.js) ========== -->
+    <section class="section section-feature" id="achievements">
+      <div class="container reveal">
+        <p class="eyebrow">★ Highlights</p>
+        <h2 class="big-title">My <span class="gradient-text">Achievements</span></h2>
+        <p class="section-note">Cards marked “Sample” are placeholders, not real results.</p>
+        <div class="filters" id="filters" role="group" aria-label="Filter achievements by category"></div>
+        <div class="grid" id="achievementGrid"></div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS (filled by script.js) ========== -->
+    <section class="section" id="projects">
+      <div class="container reveal">
+        <p class="eyebrow">Projects</p>
+        <h2>Things I am building</h2>
+        <p class="section-note">Each card shows its honest status: Planned, In progress or Completed.</p>
+        <div class="grid" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <!-- ========== CERTIFICATIONS (filled by script.js) ========== -->
+    <section class="section section-alt" id="certifications">
+      <div class="container reveal">
+        <p class="eyebrow">Certifications</p>
+        <h2>Courses and certificates</h2>
+        <div class="grid" id="certificateGrid"></div>
+      </div>
+    </section>
+
+    <!-- ========== ACTIVITIES (filled by script.js) ========== -->
+    <section class="section" id="activities">
+      <div class="container reveal">
+        <p class="eyebrow">Beyond the classroom</p>
+        <h2>Workshops and activities</h2>
+        <ol class="timeline" id="activityList"></ol>
+      </div>
+    </section>
+
+    <!-- ========== EDUCATION ========== -->
+    <section class="section section-alt" id="education">
+      <div class="container reveal">
+        <p class="eyebrow">Education</p>
+        <h2>My academic path</h2>
+        <ol class="timeline">
+          <li class="card">
+            <span class="tag">2026 – 2029 (expected) · First Year</span>
+            <h3>Bachelor of Computer Applications (BCA), Design Technology</h3>
+            <p>College: Jain University, Kochi<br>University: JAIN (Deemed-to-be University)<br>Expected graduation: 2029</p>
+          </li>
+          <li class="card">
+            <span class="tag">[Year of passing]</span>
+            <h3>[Previous qualification, e.g. Higher Secondary (Plus Two)]</h3>
+            <p>[School name] · [Board] · [Marks or grade, optional]</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section" id="contact">
+      <div class="container reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Let’s connect</h2>
+        <div class="contact-grid">
+          <div class="card">
+            <h3>Reach me</h3>
+            <p>📧 <a href="#" data-link="email" id="emailText">Add your email</a></p>
+            <p>💼 <a href="#" data-link="linkedin">LinkedIn profile</a></p>
+            <p>💻 <a href="#" data-link="github">GitHub profile</a></p>
+            <p>📍 Kochi, Kerala, India</p>
+          </div>
+
+          <form class="card" id="contactForm" novalidate>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name">
+            <small class="error" id="nameError"></small>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email">
+            <small class="error" id="emailError"></small>
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject">
+            <small class="error" id="subjectError"></small>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5"></textarea>
+            <small class="error" id="messageError"></small>
+
+            <button type="submit" class="btn btn-primary">Open in Email App</button>
+            <p class="form-status" id="formStatus" role="status">This form has no server. It prepares an email in your own email app, and you press send there.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year">2026</span> Nandha Krishnan K K · Built with HTML, CSS and JavaScript</p>
+  </footer>
+
+  <button type="button" class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <!-- Popup used for certificate and proof previews -->
+  <dialog class="modal" id="modal" aria-labelledby="modalTitle">
+    <button type="button" class="icon-btn modal-close" id="modalClose" aria-label="Close preview">✕</button>
+    <h3 id="modalTitle"></h3>
+    <img id="modalImage" alt="">
+    <p id="modalText"></p>
+  </dialog>
+
+  <div class="toast" id="toast" role="status"></div>
+  <noscript><p class="noscript">Please turn on JavaScript to see skills, achievements and projects.</p></noscript>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
